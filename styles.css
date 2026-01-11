@@ -1,0 +1,266 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  line-height: 1.5;
+  color: #111;
+  background: #fff;
+}
+:root {
+  --color1: #e6546b;
+  --color2: #da8f72;
+  --color3: #ffe792;
+  --color4: #c9daa4;
+  --color5: #8acbb5;
+  --text: #111;
+  --muted: #444;
+  --border: #e5e7eb;
+}
+.color1 {
+  color: var(--color1);
+}
+.color2 {
+  color: var(--color2);
+}
+.color3 {
+  color: var(--color3);
+}
+.color4 {
+  color: var(--color4);
+}
+.color5 {
+  color: var(--color5);
+}
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.site-header {
+  background: var(--color5);
+  color: #0b2a24;
+}
+.site-header {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    125deg,
+    var(--color5) 0%,
+    var(--color4) 75%,
+    var(--color2) 100%
+  );
+  color: #fff;
+  padding: 32px 16px;
+}
+.header-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 16px;
+}
+.title {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  font-weight: 800;
+}
+.alias {
+  font-weight: 500;
+  color: #0b2a24;
+}
+.owner {
+  margin: 0;
+  font-size: 1rem;
+}
+.section {
+  padding: 24px 0;
+}
+.intro p {
+  margin: 0;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+.media {
+  overflow: hidden;
+  height: 360px;
+}
+.media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+}
+.caption {
+  padding: 8px 12px;
+  background: var(--color4);
+  color: #0b2a24;
+  font-weight: 600;
+}
+.details {
+  padding: 12px;
+  margin: 0 24px;
+}
+.name {
+  margin: 0 0 4px 0;
+  font-size: 1.125rem;
+  color: var(--color1);
+}
+.nickname,
+.contact-number {
+  margin: 0;
+  color: var(--muted);
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.contact-title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--color1);
+}
+.contact-hint {
+  margin: 0;
+  color: var(--muted);
+}
+a.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 12px 16px;
+  min-height: 44px;
+  font-weight: 600;
+}
+.btn.primary {
+  background: var(--color1);
+  color: #fff;
+}
+.btn.whatsapp {
+  background: var(--color5);
+  color: #083c32;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.site-footer {
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+:focus-visible {
+  outline: 3px solid var(--color3);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none;
+    animation: none;
+  }
+}
+.gallery-title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--color1);
+}
+.gallery-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+.gallery-grid a {
+  display: block;
+}
+.gallery-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.header-content {
+  position: relative;
+  margin: 0 auto;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.brand-text {
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.9;
+}
+.hero-title {
+  margin: 0;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+  line-height: 1.2;
+}
+.hero-subtitle {
+  margin-top: 4px;
+  font-size: 1.25rem;
+  opacity: 0.9;
+}
+.hero-nickname {
+  font-weight: 600;
+}
+.hero-tutor {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+.bullet {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6);
+}
+.header-decor {
+  position: absolute;
+  opacity: 0.4;
+}
+.decor-left {
+  left: 0;
+  bottom: 0;
+}
+.decor-right {
+  right: 0;
+  top: 0;
+}
